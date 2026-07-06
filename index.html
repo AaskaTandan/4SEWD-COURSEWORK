@@ -3,10 +3,66 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Recipe Management System</title>
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <h1>This is my site.</h1>
-    
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <h2>Recipe MS</h2>
+        <a href="index.html">Recipes</a>
+        <a href="ingredients.html">Ingredients</a>
+        <a href="login.html">Login</a>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main-content">
+
+        <!-- Welcome Banner -->
+        <div class="welcome-banner">
+            <h1>Welcome to Recipe Management</h1>
+            <p>Manage all your recipes and ingredients in one place.</p>
+        </div>
+
+        <!-- Search Bar -->
+        <div class="search-bar">
+            <input type="text" placeholder="Search recipes...">
+            <select>
+                <option>All Difficulties</option>
+                <option>Easy</option>
+                <option>Medium</option>
+                <option>Hard</option>
+            </select>
+            <a href="add-recipe.html">+ Add New Recipe</a>
+        </div>
+
+        <!-- Recipe Grid -->
+        <h2>All Recipes</h2>
+        <div class="recipe-grid">
+            <div class="recipe-card">
+                <img src="images/imag.jpg" alt="Pasta Carbonara">
+                <h3>Pasta Carbonara</h3>
+                <p>Category: Italian</p>
+                <a href="view-recipe.html">View Recipe</a>
+            </div>
+
+            <div class="recipe-card">
+                <img src="images/chicken curry.jpg" alt="Chicken Curry">
+                <h3>Chicken Curry</h3>
+                <p>Category: Asian</p>
+                <a href="view-recipe.html">View Recipe</a>
+            </div>
+
+            <div class="recipe-card">
+                <img src="images/caesar salad.jpg" alt="Caesar Salad">
+                <h3>Caesar Salad</h3>
+                <p>Category: American</p>
+                <a href="view-recipe.html">View Recipe</a>
+            </div>
+        </div>
+
+    </div>
+
 </body>
 </html>

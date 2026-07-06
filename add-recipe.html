@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Recipe - Recipe Management</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="sidebar">
+        <h2>Recipe MS</h2>
+        <a href="index.html">Recipes</a>
+        <a href="ingredients.html">Ingredients</a>
+        <a href="login.html">Login</a>
+    </div>
+
+    <div class="main-content">
+        <h1>Add New Recipe</h1>
+
+        <form>
+            <label>Recipe Name</label>
+            <input type="text" placeholder="Enter recipe name">
+
+            <label>Description</label>
+            <textarea placeholder="Enter description"></textarea>
+
+            <label>Category</label>
+            <input type="text" placeholder="e.g. Italian, Asian">
+
+            <label>Difficulty</label>
+            <select>
+                <option>Easy</option>
+                <option>Medium</option>
+                <option>Hard</option>
+            </select>
+
+            <label>Instructions</label>
+            <textarea placeholder="Enter step by step instructions"></textarea>
+
+            <label>Ingredients</label>
+            <select>
+                <option>Select Ingredient</option>
+                <option>Pasta</option>
+                <option>Chicken</option>
+                <option>Eggs</option>
+                <option>Cheese</option>
+            </select>
+
+            <label>Quantity</label>
+            <input type="number" placeholder="Enter quantity">
+
+            <label>Recipe Image</label>
+            <input type="file" accept="image/*">
+
+            <button type="submit">Save Recipe</button>
+        </form>
+    </div>
+
+</body>
+</html>
