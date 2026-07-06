@@ -18,9 +18,9 @@
     <div class="main-content">
         <h1>Add New Ingredient</h1>
 
-        <form>
+        <form id="addIngredientForm">
             <label>Ingredient Name</label>
-            <input type="text" placeholder="Enter ingredient name">
+            <input type="text" id="ingredientName" placeholder="Enter ingredient name">
 
             <label>Unit of Measurement</label>
             <select>
@@ -35,10 +35,11 @@
             </select>
 
             <button type="submit">Save Ingredient</button>
+            <p id="ingredientError"></p>
             <br><br>
             <a href="ingredients.html">Cancel</a>
         </form>
     </div>
-
+    <script src="js/main.js"></script>
 </body>
 </html>

@@ -18,13 +18,12 @@
     <div class="main-content">
         <h1>Add New Recipe</h1>
 
-        <form>
+        <form id="addRecipeForm">
             <label>Recipe Name</label>
-            <input type="text" placeholder="Enter recipe name">
+            <input type="text" id="recipeName" placeholder="Enter recipe name">
 
             <label>Description</label>
-            <textarea placeholder="Enter description"></textarea>
-
+            <textarea id="recipeDescription" placeholder="Enter description"></textarea>
             <label>Category</label>
             <input type="text" placeholder="e.g. Italian, Asian">
 
@@ -53,9 +52,10 @@
             <label>Recipe Image</label>
             <input type="file" accept="image/*">
 
-            <button type="submit">Save Recipe</button>
+           <button type="submit">Save Recipe</button>
+           <p id="recipeError"></p>
         </form>
     </div>
-
+    <script src="js/main.js"></script>
 </body>
 </html>

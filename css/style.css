@@ -192,3 +192,16 @@ th {
     background-color: #e67e22;
     color: white;
 }
+/* Error Message */
+#recipeError {
+    color: red;
+    margin-top: 10px;
+}
+#loginError {
+    color: red;
+    margin-top: 10px;
+}
+#ingredientError {
+    color: red;
+    margin-top: 10px;
+}
