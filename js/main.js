@@ -53,7 +53,7 @@ if (loginForm) {
             loginError.textContent = 'Please enter username and password!';
         } else if (username === 'admin' && password === 'admin123') {
             alert('Login successful!');
-            window.location.href = 'index.html';
+            window.location.href = 'recipes.html';
         } else {
             loginError.textContent = 'Wrong username or password!';
         }
